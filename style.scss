@@ -1,0 +1,117 @@
+:root {
+    --grey: #1d1d1d;
+    --white: #f0f0f0;
+    --logo-white: hsl(0, 0%, 85%);
+    --logo-yellow: rgb(255, 255, 0);
+    --logo-cyan: rgb(0, 255, 255);
+    --logo-green: rgb(0, 255, 0);
+    --logo-magenta: rgb(255, 0, 255);
+    --logo-red: rgb(255, 0, 0);
+    --logo-blue: rgb(0, 0, 255);
+    --logo-black: hsl(0, 0%, 25%);
+    --fs-small: 1rem;
+    --fs-medium: 1.5rem;
+    --fs-large: 3rem;
+    @media screen and (max-width: 768px) {
+        --fs-large: 2.5rem
+    }
+}
+
+body {
+    margin: 0;
+    padding: 10vh 10vw;
+    display: flex;
+    justify-content: center;
+    background-color: var(--grey);
+    * {
+        font-family: Montserrat, sans-serif;
+        color: var(--white);
+    }
+    h1 {
+        font-size: var(--fs-medium);
+        line-height: 1em;
+        margin: 0.5em 0;
+    }
+    h2 {
+        font-size: var(--fs-small);
+        line-height: 1em;
+        margin: 0.5em 0
+    }
+    p {
+        font-size: var(--fs-small);
+        line-height: 1.2em;
+        margin: 0.5em 0;
+    }
+}
+
+.container {
+    width: 500px;
+    position: relative;
+    .profile-card {
+        padding: 25px;
+        border-radius: 10px;
+        background-color: var(--logo-black);
+        .profile-picture {
+            border: 2px solid var(--white);
+            border-radius: 100%;
+        }
+        .socials {
+            margin-top: 2em;
+            img {
+                padding: 5px;
+                opacity: 75%;
+            }
+            :hover, :active {
+                opacity: 65%;
+            }
+        }
+        .bars {
+            position: absolute;
+            top: 25px;
+            right: 25px;
+            display: flex;
+            gap: 3px;
+            * {
+                width: 5px;
+                height: 5px;
+            }
+            .yellow {
+                background-color: var(--logo-yellow);
+            }
+            .cyan {
+                background-color: var(--logo-cyan);
+            }
+            .green {
+                background-color: var(--logo-green);
+            }
+            .magenta {
+                background-color: var(--logo-magenta);
+            }
+            .red {
+                background-color: var(--logo-red);
+            }
+            .blue {
+                background-color: var(--logo-blue);
+            }
+        }
+    }
+    .links {
+        margin-top: 2em;
+        .link-card {
+            position: relative;
+            display: flex;
+            gap: 25px;
+            margin-bottom: 1em;
+            padding: 25px;
+            border-radius: 10px;
+            background-color: var(--logo-black);
+            a {
+                position: absolute;
+                inset: 0;
+            }
+        }
+        :hover, :active {
+            opacity: 90%;
+        }
+    }
+}
